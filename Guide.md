@@ -1,14 +1,19 @@
-# Variant Mod Organizer for Linux 1.0.2
+# Variant Mod Organizer for Linux 1.0.3
 
 Manage ICARUS mods on a 64-bit Intel or AMD Linux desktop. This edition runs directly on Linux. The game itself still uses Steam and Proton.
 
-## What’s new in 1.0.2
+## What’s new in 1.0.3
 
-- Save PAKs with each profile and preview replacements before switching.
-- Build a merged PAK from ICARUS tables even when the game archive contains a Windows build path.
-- Write a README and share it with your PAK in one ZIP. Inspect embedded details without extracting the mod.
-- Check for damaged files, game version differences and possible conflicts with enabled mods.
-- See your last server pack check and choose which updates to follow on the dashboard.
+- Check downloads in **Build profile**, or choose **Add to profile** in Downloads. Review builds or extracts supported mods for you.
+- Get a pop-up when a new organizer version is ready. You decide when to update.
+- Follow a server pack to get a separate pop-up when its PAKs or profile change.
+- Read release notes with headings, bold text and lists in the launcher.
+
+### Update reminders
+
+The organizer checks GitHub at startup and every six hours while open. Turn off **Check for organizer updates automatically** in **Settings** if you prefer to check manually. Server pack alerts stay off until you opt in under **Server packs**.
+
+**Remind me later** hides that notice until you reopen the organizer. **Skip this version** silences one organizer version. **Dismiss update** hides the current pack changes. You can still review either update manually.
 
 Choose one installation method. Close the organizer before upgrading.
 
@@ -16,13 +21,13 @@ Choose one installation method. Close the organizer before upgrading.
 
 Open the .deb file in your software installer or run the following command from your download folder.
 
-    sudo apt install ./variant-mod-organizer_1.0.2_amd64.deb
+    sudo apt install ./variant-mod-organizer_1.0.3_amd64.deb
 
 Open **Variant Mod Organizer** from your applications menu. To remove it, run `sudo apt remove variant-mod-organizer`.
 
 ## Install for your account
 
-Extract `Variant-Mod-Organizer-Linux-1.0.2-x64.tar.gz` and open a terminal inside the extracted folder. Run the installer as your normal user.
+Extract `Variant-Mod-Organizer-Linux-1.0.3-x64.tar.gz` and open a terminal inside the extracted folder. Run the installer as your normal user.
 
     ./install.sh
 
@@ -43,11 +48,13 @@ The archive includes .NET. You need a glibc desktop with X11 or XWayland, the st
 
 ## Switch profiles
 
-In **Mod profiles**, choose **Build profile** to pick from Downloads, Enabled and Disabled. A downloaded PAK or a PAK from a single-PAK ZIP goes into Disabled when you save. Your original downloads stay in place.
+Check the box beside each mod in **Build profile**. You can also select files in **Downloads**, click **Add to profile** and choose a new or existing profile.
 
-- For EXMOD or EXMODZ files, choose **Build PAK**. Return to **Mod profiles**, choose **Resume profile** and add the finished PAK.
-- Use **Extract PAKs** to choose individual files from a supported ZIP. For other archives, extract them in a separate folder and use **Add extracted PAK**.
-- If you already have a mod with that name, choose **Select installed**.
+- Check a PAK or an installed copy to include it. Matching downloads use the installed file.
+- Check a ZIP, 7z or RAR archive. If it contains several versions, choose the files you want when you review the profile.
+- Check an EXMOD or EXMODZ to build a PAK from your game data during review. Use **Merge workspace** if you need to resolve conflicts or customize the build.
+
+**Review profile** prepares copies without changing your enabled mods. Going back discards temporary files. **Save profile** puts new PAKs in Disabled until you apply the profile. Your downloads stay in place.
 
 **Save current** saves copies of your enabled PAKs. Each profile keeps its own folder. Saving changes records the selected installed versions and keeps earlier copies, so allow extra disk space. Older profiles that only list filenames still work. Save them again to keep copies.
 

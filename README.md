@@ -1,16 +1,15 @@
-# Variant Mod Organizer for Linux 1.0.2
+# Variant Mod Organizer for Linux 1.0.3
 
 I built this organizer for my Variant servers and decided to share it with other ICARUS players. You can use it for your own servers or solo games.
 
 **[Download the latest Linux release](https://github.com/VariantCreator/Variant-Mod-Organizer-Linux/releases/latest)** · [Installation and first steps](Guide.md)
 
-## What’s new in 1.0.2
+## What’s new in 1.0.3
 
-- Choose PAKs from Downloads, Enabled or Disabled. Each profile keeps its own copies and shows you what will change before you switch.
-- Add a README to your merged PAK and share both files in one ZIP. Open **View PAK details** to read the author, version and description.
-- **Verify PAK** checks for damage, compares game versions when available and flags possible overlaps with enabled mods. An older mod may still work.
-- See the last local server pack check and choose which updates to follow on your dashboard.
-- Merge game tables from ICARUS archives that contain Windows build paths.
+- Check downloads in **Build profile**, or choose **Add to profile** in Downloads. Review builds or extracts supported mods for you.
+- Get a pop-up when a new organizer version is ready. You decide when to update.
+- Follow a server pack to get a separate pop-up when its PAKs or profile change.
+- Read release notes with headings, bold text and lists in the launcher.
 
 ## Install the organizer
 
