@@ -1,6 +1,14 @@
-# Variant Mod Organizer for Linux 1.0
+# Variant Mod Organizer for Linux 1.0.2
 
 Manage ICARUS mods on a 64-bit Intel or AMD Linux desktop. This edition runs directly on Linux. The game itself still uses Steam and Proton.
+
+## What’s new in 1.0.2
+
+- Save PAKs with each profile and preview replacements before switching.
+- Build a merged PAK from ICARUS tables even when the game archive contains a Windows build path.
+- Write a README and share it with your PAK in one ZIP. Inspect embedded details without extracting the mod.
+- Check for damaged files, game version differences and possible conflicts with enabled mods.
+- See your last server pack check and choose which updates to follow on the dashboard.
 
 Choose one installation method. Close the organizer before upgrading.
 
@@ -8,13 +16,13 @@ Choose one installation method. Close the organizer before upgrading.
 
 Open the .deb file in your software installer or run the following command from your download folder.
 
-    sudo apt install ./variant-mod-organizer_1.0_amd64.deb
+    sudo apt install ./variant-mod-organizer_1.0.2_amd64.deb
 
 Open **Variant Mod Organizer** from your applications menu. To remove it, run `sudo apt remove variant-mod-organizer`.
 
 ## Install for your account
 
-Extract `Variant-Mod-Organizer-Linux-1.0-x64.tar.gz` and open a terminal inside the extracted folder. Run the installer as your normal user.
+Extract `Variant-Mod-Organizer-Linux-1.0.2-x64.tar.gz` and open a terminal inside the extracted folder. Run the installer as your normal user.
 
     ./install.sh
 
@@ -33,17 +41,37 @@ The archive includes .NET. You need a glibc desktop with X11 or XWayland, the st
 5. Open **Mod profiles** to save a selection for each server. Downloads copied into a profile stay disabled until you apply it.
 6. Use **Launch in Steam** for a Steam game installation. If Steam opens a different library, confirm the game location in Steam. Start a dedicated server with your usual server tools.
 
+## Switch profiles
+
+In **Mod profiles**, choose **Build profile** to pick from Downloads, Enabled and Disabled. A downloaded PAK or a PAK from a single-PAK ZIP goes into Disabled when you save. Your original downloads stay in place.
+
+- For EXMOD or EXMODZ files, choose **Build PAK**. Return to **Mod profiles**, choose **Resume profile** and add the finished PAK.
+- Use **Extract PAKs** to choose individual files from a supported ZIP. For other archives, extract them in a separate folder and use **Add extracted PAK**.
+- If you already have a mod with that name, choose **Select installed**.
+
+**Save current** saves copies of your enabled PAKs. Each profile keeps its own folder. Saving changes records the selected installed versions and keeps earlier copies, so allow extra disk space. Older profiles that only list filenames still work. Save them again to keep copies.
+
+Choose **Review and apply** to see what will change. If a saved PAK differs from an installed one with the same name, the preview shows the replacement. Applying the change backs up the installed file first.
+
 ## Merging mods
 
 Select files in Downloads or Manage installed and choose **Add to merge**. In **Merge workspace**, add the remaining inputs, analyze the files, review conflicts and choose a name for the new PAK. Save it outside the game's Content folder. Install the result and disable only the originals it replaces. Keep standalone mods enabled.
 
 Use **Create a mod** to edit JSON table rows. Save an EXMOD to keep editing or build a new PAK.
 
+In **PAK details**, enter any instructions in the README field. **Create a distribution ZIP** bundles the PAK with `README.txt`, including your author name, version and notes. Leave it off to save your notes beside the PAK as a separate `.README.txt` file. Choose PAK compression separately. Use **View embedded details** after building or **View PAK details** in the tools to read the author, version and description inside a PAK.
+
+**Verify PAK** checks file contents, compares available game version information with your installation and looks for overlaps with enabled mods. An older mod may still work. Unknown means there wasn't enough information to compare. A clean result can't rule out every conflict or confirm how the mod plays.
+
 ## Server packs
 
 Choose **Use Linux repository** for the Variant Linux feed or enter the GitHub repository your server uses. Select **Check now**. If the server hasn't published a pack yet, you can keep using your own mods.
 
-Choose **Check local files** to see what's missing. Download the missing files, then choose **Install selected**. Files in Downloads still need to be installed. Review your profile and load order before joining.
+**Not checked yet** means the organizer hasn't compared your files with the pack. Choose **Check local files** to see the time of the check and what's missing. Download the missing files, then choose **Install selected**. Files in Downloads still need to be installed.
+
+If the server offers a profile, **Review profile** lets you inspect the server's list and save it. Open **Mod profiles** to switch to a saved profile. Review your profile and load order before joining.
+
+To get dashboard alerts, choose **PAK updates**, **Server profiles** or both and select **Save alerts**. Checks run at startup and every six hours while the app is open. **Stop following** turns them off.
 
 ## Linux updates
 
