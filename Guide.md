@@ -1,13 +1,14 @@
-# Variant Mod Organizer for Linux 1.0.3
+# Variant Mod Organizer for Linux 1.0.5
 
 Manage ICARUS mods on a 64-bit Intel or AMD Linux desktop. This edition runs directly on Linux. The game itself still uses Steam and Proton.
 
-## What’s new in 1.0.3
+## What’s new in 1.0.5
 
-- Check downloads in **Build profile**, or choose **Add to profile** in Downloads. Review builds or extracts supported mods for you.
-- Get a pop-up when a new organizer version is ready. You decide when to update.
-- Follow a server pack to get a separate pop-up when its PAKs or profile change.
-- Read release notes with headings, bold text and lists in the launcher.
+- **Create data mod** shows the ICARUS version, data revision and number of tables loaded from your game.
+- If ICARUS updates while you’re editing, saving keeps the original build information. Reopen the project to review your edits against the new tables.
+- **Verify** compares the data revision in newer PAKs with your installation. Older mods may still work if the revisions differ.
+
+After a game update, let Steam finish, then reopen your project or analyze your merge again from the original mods. Existing PAKs stay as they are until you rebuild them. If you only have a merged PAK, you can try rebuilding it on its own in **Merge workspace** if it includes a complete EXMOD. Keep a backup and enable only one copy.
 
 ### Update reminders
 
@@ -21,13 +22,13 @@ Choose one installation method. Close the organizer before upgrading.
 
 Open the .deb file in your software installer or run the following command from your download folder.
 
-    sudo apt install ./variant-mod-organizer_1.0.3_amd64.deb
+    sudo apt install ./variant-mod-organizer_1.0.5_amd64.deb
 
 Open **Variant Mod Organizer** from your applications menu. To remove it, run `sudo apt remove variant-mod-organizer`.
 
 ## Install for your account
 
-Extract `Variant-Mod-Organizer-Linux-1.0.3-x64.tar.gz` and open a terminal inside the extracted folder. Run the installer as your normal user.
+Extract `Variant-Mod-Organizer-Linux-1.0.5-x64.tar.gz` and open a terminal inside the extracted folder. Run the installer as your normal user.
 
     ./install.sh
 

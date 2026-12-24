@@ -1,15 +1,16 @@
-# Variant Mod Organizer for Linux 1.0.3
+# Variant Mod Organizer for Linux 1.0.5
 
 I built this organizer for my Variant servers and decided to share it with other ICARUS players. You can use it for your own servers or solo games.
 
 **[Download the latest Linux release](https://github.com/VariantCreator/Variant-Mod-Organizer-Linux/releases/latest)** · [Installation and first steps](Guide.md)
 
-## What’s new in 1.0.3
+## What’s new in 1.0.5
 
-- Check downloads in **Build profile**, or choose **Add to profile** in Downloads. Review builds or extracts supported mods for you.
-- Get a pop-up when a new organizer version is ready. You decide when to update.
-- Follow a server pack to get a separate pop-up when its PAKs or profile change.
-- Read release notes with headings, bold text and lists in the launcher.
+- **Create data mod** shows the ICARUS version, data revision and number of tables loaded from your game.
+- If ICARUS updates while you’re editing, saving keeps the original build information. Reopen the project to review your edits against the new tables.
+- **Verify** compares the data revision in newer PAKs with your installation. Older mods may still work if the revisions differ.
+
+After a game update, let Steam finish, then reopen your project or analyze your merge again from the original mods. Existing PAKs stay as they are until you rebuild them. If you only have a merged PAK, you can try rebuilding it on its own in **Merge workspace** if it includes a complete EXMOD. Keep a backup and enable only one copy.
 
 ## Install the organizer
 
