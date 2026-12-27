@@ -1,14 +1,12 @@
-# Variant Mod Organizer for Linux 1.0.6
+# Variant Mod Organizer for Linux 1.0.7
 
 Manage ICARUS mods on a 64-bit Intel or AMD Linux desktop. This edition runs directly on Linux. The game itself still uses Steam and Proton.
 
-## What’s new in 1.0.6
+## What’s new in 1.0.7
 
-On 1.0.5? Choose **Linux downloads** in the update notice or in **Settings**. Choose the same package type you installed last time.
-
-- Merge audio settings and other INI changes alongside game data and assets. Choose **Auto patch** when a matching patch is available for a shared menu.
-- Add an existing merged PAK alongside new mods. Review conflicting settings, controls and shared assets before you build.
-- Choose **Open pack or UE4SS ZIP** to prepare separate copies of Lua mods and add companion PAKs to your list.
+- **Merge workspace** automatically applies a matching settings menu patch during analysis.
+- **Verify** flags known controller menu conflicts. The organizer blocks a build if it detects a known mismatch it can’t repair.
+- To repair a previous merge, add the PAK to **Merge workspace** and analyze it. Review the result, save it under a new name and disable the old copy before playing.
 
 ### Game data
 
@@ -30,13 +28,13 @@ Choose one installation method. Close the organizer before upgrading.
 
 Open the .deb file in your software installer or run the following command from your download folder.
 
-    sudo apt install ./variant-mod-organizer_1.0.6_amd64.deb
+    sudo apt install ./variant-mod-organizer_1.0.7_amd64.deb
 
 Open **Variant Mod Organizer** from your applications menu. To remove it, run `sudo apt remove variant-mod-organizer`.
 
 ## Install for your account
 
-Extract `Variant-Mod-Organizer-Linux-1.0.6-x64.tar.gz` and open a terminal inside the extracted folder. Run the installer as your normal user.
+Extract `Variant-Mod-Organizer-Linux-1.0.7-x64.tar.gz` and open a terminal inside the extracted folder. Run the installer as your normal user.
 
     ./install.sh
 
@@ -79,11 +77,11 @@ Use **Add files** for a merged PAK, then add the new mods and analyze them toget
 
 The organizer uses embedded EXMOD edits when available. For other tables it compares the file with your game. Missing fields and rows keep their current defaults. If an edit depends on removing those defaults or the EXMOD disagrees with the table, check the original mods before using the result.
 
-### Voice, controls and menus
+### Audio, controls and menus
 
-Add the original Icarus Voice PAK or its download ZIP. Its audio configuration stays inside the PAK at `Icarus/Config/Windows/WindowsEngine.ini`. Leave the old standalone audio patch disabled. The organizer keeps unrelated INI keys together and asks about competing values. Check shared keys carefully. Keeping two actions on one button can trigger both.
+A PAK can include both game assets and audio settings. The organizer keeps unrelated INI keys together and asks about competing values. Check shared keys carefully. Keeping two actions on one button can trigger both.
 
-For matching Voice and GamePad Support builds, choose **Auto patch** to keep both menus. If the patch isn’t offered, choosing one compiled menu or gameplay asset can remove features from the other mod. Look for a matching author patch. File checks can’t confirm in-game behavior.
+Check the list of applied patches before you build. If no matching patch is available, choosing one compiled menu or gameplay asset can remove features from the other mod. Look for a matching author patch. File checks can’t confirm in-game behavior.
 
 ### UE4SS and mod packs
 

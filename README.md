@@ -1,16 +1,14 @@
-# Variant Mod Organizer for Linux 1.0.6
+# Variant Mod Organizer for Linux 1.0.7
 
 I built this organizer for my Variant servers and decided to share it with other ICARUS players. You can use it for your own servers or solo games.
 
 **[Download the latest Linux release](https://github.com/VariantCreator/Variant-Mod-Organizer-Linux/releases/latest)** · [Installation and first steps](Guide.md)
 
-## What’s new in 1.0.6
+## What’s new in 1.0.7
 
-On 1.0.5? Choose **Linux downloads** in the update notice or in **Settings**. Choose the same package type you installed last time.
-
-- Merge audio settings and other INI changes alongside game data and assets. Choose **Auto patch** when a matching patch is available for a shared menu.
-- Add an existing merged PAK alongside new mods. Review conflicting settings, controls and shared assets before you build.
-- Choose **Open pack or UE4SS ZIP** to prepare separate copies of Lua mods and add companion PAKs to your list.
+- **Merge workspace** automatically applies a matching settings menu patch during analysis.
+- **Verify** flags known controller menu conflicts. The organizer blocks a build if it detects a known mismatch it can’t repair.
+- To repair a previous merge, add the PAK to **Merge workspace** and analyze it. Review the result, save it under a new name and disable the old copy before playing.
 
 ### Game data
 
