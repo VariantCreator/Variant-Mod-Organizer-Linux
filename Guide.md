@@ -1,14 +1,16 @@
-# Variant Mod Organizer for Linux 1.0.5
+# Variant Mod Organizer for Linux 1.0.6
 
 Manage ICARUS mods on a 64-bit Intel or AMD Linux desktop. This edition runs directly on Linux. The game itself still uses Steam and Proton.
 
-## What’s new in 1.0.5
+## What’s new in 1.0.6
 
-Already on 1.0.5? Close the organizer and reinstall the new download. Run `sudo apt install --reinstall ./variant-mod-organizer_1.0.5_amd64.deb` or extract the new tarball and run `./install.sh` as your regular user. The version stayed the same, so you won’t get another update prompt.
+On 1.0.5? Choose **Linux downloads** in the update notice or in **Settings**. Choose the same package type you installed last time.
 
 - Add Icarus Voice directly to a merge, including its audio settings. **Auto patch** can combine the settings menu with matching GamePad Support builds.
 - Add an existing merged PAK alongside new mods. Review conflicting settings, controls and shared assets before you build.
 - Choose **Open pack or UE4SS ZIP** to prepare separate copies of Lua mods and add companion PAKs to your list.
+
+### Game data
 
 - **Create data mod** shows the ICARUS version, data revision and number of tables loaded from your game.
 - If ICARUS updates while you’re editing, saving keeps the original build information. Reopen the project to review your edits against the new tables.
@@ -28,13 +30,13 @@ Choose one installation method. Close the organizer before upgrading.
 
 Open the .deb file in your software installer or run the following command from your download folder.
 
-    sudo apt install ./variant-mod-organizer_1.0.5_amd64.deb
+    sudo apt install ./variant-mod-organizer_1.0.6_amd64.deb
 
 Open **Variant Mod Organizer** from your applications menu. To remove it, run `sudo apt remove variant-mod-organizer`.
 
 ## Install for your account
 
-Extract `Variant-Mod-Organizer-Linux-1.0.5-x64.tar.gz` and open a terminal inside the extracted folder. Run the installer as your normal user.
+Extract `Variant-Mod-Organizer-Linux-1.0.6-x64.tar.gz` and open a terminal inside the extracted folder. Run the installer as your normal user.
 
     ./install.sh
 
