@@ -4,11 +4,17 @@ Manage ICARUS mods on a 64-bit Intel or AMD Linux desktop. This edition runs dir
 
 ## What’s new in 1.0.5
 
+Already on 1.0.5? Close the organizer and reinstall the new download. Run `sudo apt install --reinstall ./variant-mod-organizer_1.0.5_amd64.deb` or extract the new tarball and run `./install.sh` as your regular user. The version stayed the same, so you won’t get another update prompt.
+
+- Add Icarus Voice directly to a merge, including its audio settings. **Auto patch** can combine the settings menu with matching GamePad Support builds.
+- Add an existing merged PAK alongside new mods. Review conflicting settings, controls and shared assets before you build.
+- Choose **Open pack or UE4SS ZIP** to prepare separate copies of Lua mods and add companion PAKs to your list.
+
 - **Create data mod** shows the ICARUS version, data revision and number of tables loaded from your game.
 - If ICARUS updates while you’re editing, saving keeps the original build information. Reopen the project to review your edits against the new tables.
 - **Verify** compares the data revision in newer PAKs with your installation. Older mods may still work if the revisions differ.
 
-After a game update, let Steam finish, then reopen your project or analyze your merge again from the original mods. Existing PAKs stay as they are until you rebuild them. If you only have a merged PAK, you can try rebuilding it on its own in **Merge workspace** if it includes a complete EXMOD. Keep a backup and enable only one copy.
+After an ICARUS update, reopen the project or analyze your mods again. Use the originals when possible so you can review every change.
 
 ### Update reminders
 
@@ -64,6 +70,26 @@ Choose **Review and apply** to see what will change. If a saved PAK differs from
 ## Merging mods
 
 Select files in Downloads or Manage installed and choose **Add to merge**. In **Merge workspace**, add the remaining inputs, analyze the files, review conflicts and choose a name for the new PAK. Save it outside the game's Content folder. Install the result and disable only the originals it replaces. Keep standalone mods enabled.
+
+### Add to a merge you already have
+
+Use **Add files** for a merged PAK, then add the new mods and analyze them together. The pack counts as one input. You can reuse the edits it contains, but you can’t recover choices discarded in the first merge. Save under a new name and keep the old pack until you’ve tried the replacement. Enable only one copy.
+
+The organizer uses embedded EXMOD edits when available. For other tables it compares the file with your game. Missing fields and rows keep their current defaults. If an edit depends on removing those defaults or the EXMOD disagrees with the table, check the original mods before using the result.
+
+### Voice, controls and menus
+
+Add the original Icarus Voice PAK or its download ZIP. Its audio configuration stays inside the PAK at `Icarus/Config/Windows/WindowsEngine.ini`. Leave the old standalone audio patch disabled. The organizer keeps unrelated INI keys together and asks about competing values. Check shared keys carefully. Keeping two actions on one button can trigger both.
+
+For matching Voice and GamePad Support builds, choose **Auto patch** to keep both menus. If the patch isn’t offered, choosing one compiled menu or gameplay asset can remove features from the other mod. Look for a matching author patch. File checks can’t confirm in-game behavior.
+
+### UE4SS and mod packs
+
+Choose **Open pack or UE4SS ZIP** and pick a folder outside ICARUS. Review the PAKs added to the list and remove alternate editions or server-only files before analyzing. Packs with several files can include different versions of the same mod.
+
+For Lua mods, keep the named folder that contains `Scripts/main.lua`. Review the scripts first. Only copy trusted folders from the prepared `Mods` folder to your UE4SS installation. Follow the author’s steps to enable each one in your existing `mods.txt`. Keep your own settings. Loader files and native plugins need separate installation. The organizer never runs scripts or folds them into a PAK. Leave `LogicMods` files separate and check `Reference` for any included instructions.
+
+### Create or share a PAK
 
 Use **Create a mod** to edit JSON table rows. Save an EXMOD to keep editing or build a new PAK.
 

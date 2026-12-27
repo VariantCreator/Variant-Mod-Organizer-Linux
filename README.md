@@ -6,11 +6,17 @@ I built this organizer for my Variant servers and decided to share it with other
 
 ## What’s new in 1.0.5
 
+Already on 1.0.5? Close the organizer and reinstall the new download. Run `sudo apt install --reinstall ./variant-mod-organizer_1.0.5_amd64.deb` or extract the new tarball and run `./install.sh` as your regular user. The version stayed the same, so you won’t get another update prompt.
+
+- Add Icarus Voice directly to a merge, including its audio settings. **Auto patch** can combine the settings menu with matching GamePad Support builds.
+- Add an existing merged PAK alongside new mods. Review conflicting settings, controls and shared assets before you build.
+- Choose **Open pack or UE4SS ZIP** to prepare separate copies of Lua mods and add companion PAKs to your list.
+
 - **Create data mod** shows the ICARUS version, data revision and number of tables loaded from your game.
 - If ICARUS updates while you’re editing, saving keeps the original build information. Reopen the project to review your edits against the new tables.
 - **Verify** compares the data revision in newer PAKs with your installation. Older mods may still work if the revisions differ.
 
-After a game update, let Steam finish, then reopen your project or analyze your merge again from the original mods. Existing PAKs stay as they are until you rebuild them. If you only have a merged PAK, you can try rebuilding it on its own in **Merge workspace** if it includes a complete EXMOD. Keep a backup and enable only one copy.
+After an ICARUS update, reopen the project or analyze your mods again. Use the originals when possible so you can review every change.
 
 ## Install the organizer
 
