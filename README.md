@@ -8,7 +8,7 @@ I built this organizer for my Variant servers and decided to share it with other
 
 On 1.0.5? Choose **Linux downloads** in the update notice or in **Settings**. Choose the same package type you installed last time.
 
-- Add Icarus Voice directly to a merge, including its audio settings. **Auto patch** can combine the settings menu with matching GamePad Support builds.
+- Merge audio settings and other INI changes alongside game data and assets. Choose **Auto patch** when a matching patch is available for a shared menu.
 - Add an existing merged PAK alongside new mods. Review conflicting settings, controls and shared assets before you build.
 - Choose **Open pack or UE4SS ZIP** to prepare separate copies of Lua mods and add companion PAKs to your list.
 
