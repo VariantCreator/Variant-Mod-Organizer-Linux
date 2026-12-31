@@ -1,8 +1,15 @@
-# Variant Mod Organizer for Linux 1.0.7
+# Variant Mod Organizer for Linux 1.0.8
 
 Manage ICARUS mods on a 64-bit Intel or AMD Linux desktop. This edition runs directly on Linux. The game itself still uses Steam and Proton.
 
-## What’s new in 1.0.7
+## What’s new in 1.0.8
+
+- Free Nexus accounts can pick a file in Variant, finish on Nexus and send it straight back to the open library.
+- **Nexus download link** checks which app handles links on this desktop. You can keep another manager and use manual downloads.
+- The organizer queues new links while a download is running. Files appear in **Downloads** as they finish.
+- Future update notices can download and open the right Linux package for you.
+
+## Merge workspace
 
 - **Merge workspace** automatically applies a matching settings menu patch during analysis.
 - **Verify** flags known controller menu conflicts. The organizer blocks a build if it detects a known mismatch it can’t repair.
@@ -22,19 +29,23 @@ The organizer checks GitHub at startup and every six hours while open. Turn off 
 
 **Remind me later** hides that notice until you reopen the organizer. **Skip this version** silences one organizer version. **Dismiss update** hides the current pack changes. You can still review either update manually.
 
-Choose one installation method. Close the organizer before upgrading.
+On 1.0.7, **Linux downloads** opens GitHub. Choose the same package you used when you installed Variant.
+
+Starting in 1.0.8, the notification can download and check the next update for you. Choose **Download and open .deb** for a Debian install or **Download and open archive** for the portable and per-user versions. **Linux downloads** still opens the release page.
+
+Close the organizer before installing the update. For an archive, extract it to a new folder and follow the steps below.
 
 ## Debian and Ubuntu
 
 Open the .deb file in your software installer or run the following command from your download folder.
 
-    sudo apt install ./variant-mod-organizer_1.0.7_amd64.deb
+    sudo apt install ./variant-mod-organizer_1.0.8_amd64.deb
 
 Open **Variant Mod Organizer** from your applications menu. To remove it, run `sudo apt remove variant-mod-organizer`.
 
 ## Install for your account
 
-Extract `Variant-Mod-Organizer-Linux-1.0.7-x64.tar.gz` and open a terminal inside the extracted folder. Run the installer as your normal user.
+Extract `Variant-Mod-Organizer-Linux-1.0.8-x64.tar.gz` and open a terminal inside the extracted folder. Run the installer as your normal user.
 
     ./install.sh
 
@@ -52,6 +63,18 @@ The archive includes .NET. You need a glibc desktop with X11 or XWayland, the st
 4. In **Downloads**, select a PAK or ZIP and choose **Install selected**. Open **Manage installed** to enable or disable mods. **Load order** lets you review filename changes and restore original names.
 5. Open **Mod profiles** to save a selection for each server. Downloads copied into a profile stay disabled until you apply it.
 6. Use **Launch in Steam** for a Steam game installation. If Steam opens a different library, confirm the game location in Steam. Start a dedicated server with your usual server tools.
+
+## Download from Nexus
+
+Open **Browse mods → Nexus Mods → Connect Nexus** and sign in with your personal API key. Your key stays in memory until you disconnect or close the organizer. Premium accounts can download directly.
+
+1. For a free account, open **Nexus download link** and choose **Use Variant for Nexus links**. This is optional and changes the desktop default for NXM links across all games. Variant only supports ICARUS.
+2. In **Files and details**, select the file and choose **Continue on Nexus**. Finish the download steps in your browser with the same account. Allow it to open Variant when prompted.
+3. Keep Variant open. The file will appear in **Downloads**. Choose **Install selected** when you want to install it.
+
+If the browser opens a different app, check its permissions for external links and choose **Check again** in Variant. You need xdg-utils for desktop integration. If you move an extracted copy, run setup again. You can also paste a temporary ICARUS link into **Nexus download link**. Keep that link private.
+
+If a file only offers **Manual Download**, save it in your browser and use **Downloads → Add local files**.
 
 ## Switch profiles
 

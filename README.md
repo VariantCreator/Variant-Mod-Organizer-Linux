@@ -1,22 +1,17 @@
-# Variant Mod Organizer for Linux 1.0.7
+# Variant Mod Organizer for Linux 1.0.8
 
 I built this organizer for my Variant servers and decided to share it with other ICARUS players. You can use it for your own servers or solo games.
 
 **[Download the latest Linux release](https://github.com/VariantCreator/Variant-Mod-Organizer-Linux/releases/latest)** · [Installation and first steps](Guide.md)
 
-## What’s new in 1.0.7
+## What’s new in 1.0.8
 
-- **Merge workspace** automatically applies a matching settings menu patch during analysis.
-- **Verify** flags known controller menu conflicts. The organizer blocks a build if it detects a known mismatch it can’t repair.
-- To repair a previous merge, add the PAK to **Merge workspace** and analyze it. Review the result, save it under a new name and disable the old copy before playing.
+- Free Nexus accounts can pick a file in Variant, finish on Nexus and send it straight back to the open library.
+- **Nexus download link** checks which app handles links on this desktop. You can keep another manager and use manual downloads.
+- The organizer queues new links while a download is running. Files appear in **Downloads** as they finish.
+- Future update notices can download and open the right Linux package for you.
 
-### Game data
-
-- **Create data mod** shows the ICARUS version, data revision and number of tables loaded from your game.
-- If ICARUS updates while you’re editing, saving keeps the original build information. Reopen the project to review your edits against the new tables.
-- **Verify** compares the data revision in newer PAKs with your installation. Older mods may still work if the revisions differ.
-
-After an ICARUS update, reopen the project or analyze your mods again. Use the originals when possible so you can review every change.
+For a free Nexus account, open **Browse mods → Nexus Mods → Nexus download link** and choose **Use Variant for Nexus links**. Sign in to the same account in your browser. When Nexus asks, let it open Variant. Premium accounts can still download directly.
 
 ## Install the organizer
 
