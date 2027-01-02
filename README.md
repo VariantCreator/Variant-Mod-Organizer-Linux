@@ -1,15 +1,16 @@
-# Variant Mod Organizer for Linux 1.0.8
+# Variant Mod Organizer for Linux 1.0.9
 
 I built this organizer for my Variant servers and decided to share it with other ICARUS players. You can use it for your own servers or solo games.
 
 **[Download the latest Linux release](https://github.com/VariantCreator/Variant-Mod-Organizer-Linux/releases/latest)** · [Installation and first steps](Guide.md)
 
-## What’s new in 1.0.8
+## What’s new in 1.0.9
 
-- Free Nexus accounts can pick a file in Variant, finish on Nexus and send it straight back to the open library.
-- **Nexus download link** checks which app handles links on this desktop. You can keep another manager and use manual downloads.
-- The organizer queues new links while a download is running. Files appear in **Downloads** as they finish.
-- Future update notices can download and open the right Linux package for you.
+- See the GitHub release title in the pop-up, on Overview and in **Server packs**.
+- The pack notice clears once all required PAKs are installed, enabled and verified. Downloading alone leaves it visible.
+- The profile notice clears when you save the profile or Variant verifies a matching saved copy. You can preview a profile without dismissing its update.
+
+## Nexus downloads
 
 For a free Nexus account, open **Browse mods → Nexus Mods → Nexus download link** and choose **Use Variant for Nexus links**. Sign in to the same account in your browser. When Nexus asks, let it open Variant. Premium accounts can still download directly.
 

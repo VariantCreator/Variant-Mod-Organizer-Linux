@@ -1,8 +1,14 @@
-# Variant Mod Organizer for Linux 1.0.8
+# Variant Mod Organizer for Linux 1.0.9
 
 Manage ICARUS mods on a 64-bit Intel or AMD Linux desktop. This edition runs directly on Linux. The game itself still uses Steam and Proton.
 
-## What’s new in 1.0.8
+## What’s new in 1.0.9
+
+- See the GitHub release title in the pop-up, on Overview and in **Server packs**.
+- The pack notice clears once all required PAKs are installed, enabled and verified. Downloading alone leaves it visible.
+- The profile notice clears when you save the profile or Variant verifies a matching saved copy. You can preview a profile without dismissing its update.
+
+## Nexus downloads and organizer updates
 
 - Free Nexus accounts can pick a file in Variant, finish on Nexus and send it straight back to the open library.
 - **Nexus download link** checks which app handles links on this desktop. You can keep another manager and use manual downloads.
@@ -39,13 +45,13 @@ Close the organizer before installing the update. For an archive, extract it to 
 
 Open the .deb file in your software installer or run the following command from your download folder.
 
-    sudo apt install ./variant-mod-organizer_1.0.8_amd64.deb
+    sudo apt install ./variant-mod-organizer_1.0.9_amd64.deb
 
 Open **Variant Mod Organizer** from your applications menu. To remove it, run `sudo apt remove variant-mod-organizer`.
 
 ## Install for your account
 
-Extract `Variant-Mod-Organizer-Linux-1.0.8-x64.tar.gz` and open a terminal inside the extracted folder. Run the installer as your normal user.
+Extract `Variant-Mod-Organizer-Linux-1.0.9-x64.tar.gz` and open a terminal inside the extracted folder. Run the installer as your normal user.
 
     ./install.sh
 
